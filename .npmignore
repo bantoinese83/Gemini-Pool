@@ -1,0 +1,13 @@
+src/
+tests/
+examples/
+.env
+.github/
+.vscode/
+tsconfig.json
+vitest.config.ts
+README.md (except for publishing)
+CHANGELOG.md (except for publishing)
+node_modules/
+.DS_Store
+*.log
